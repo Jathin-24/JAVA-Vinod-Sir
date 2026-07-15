@@ -1,0 +1,7 @@
+read your name. age, and then display.
+Read length and breadth of a rectangle and calculate the area.
+Read the person basic salary and calculate the annual salary.
+Read the 3 subjects marks and calculate total and average for 5 students.
+Read the age of a  person and display age after 5 years.
+Read 3 int values and initialize those values to 3 instances variable and print. 
+Create a class with instances variable account number and name and balance ,initialize values and print using  two different methods.

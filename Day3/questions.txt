@@ -1,0 +1,1 @@
+1. java program to define 3 different classes each class with method requirements 

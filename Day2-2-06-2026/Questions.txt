@@ -1,0 +1,10 @@
+1.print default values of all primitive data types 
+2.print the range of byte , short and integer 
+3.print the size of all primitive data types 
+4.print the ascii character of your area pincode 
+5.print the default alue of boolean and character 
+6.define 2 classes each class should contain 2 methods . each method with 2 statements . execute the code
+7.print the default value of the string 
+8.write an example program to define a class with two methods -> first method should be any example program for implicit type casting  and second method should be explicit type casting  
+9.write a java program syntax and do the possible modifications we can do 
+10.Define a class with a method . method code should be to display the java program syntax as output .
